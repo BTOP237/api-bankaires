@@ -8,7 +8,7 @@ const swaggerDocument = {
     description: "API bancaire complète : users, dépôts, retraits et transactions"
   },
   servers: [
-    { url: "http://localhost:3000" }
+    { url: "https://api-bankaires.onrender.com" }
   ],
 
   tags: [
